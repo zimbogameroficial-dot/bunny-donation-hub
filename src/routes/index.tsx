@@ -2,9 +2,6 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { Check, Copy, Heart, ShieldCheck, Stethoscope } from "lucide-react";
 import hero from "../assets/coelho-hero.jpg";
-import photoA from "../assets/coelho-a.jpg";
-import photoB from "../assets/coelho-b.jpg";
-import photoC from "../assets/coelho-c.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -119,29 +116,6 @@ function DonationPage() {
               <h3 className="mt-5 font-display text-xl font-semibold">Alimentação e bem-estar</h3>
               <p className="mt-2 leading-7 text-[#75645a]">Alimentação adequada, higiene, transporte e outros itens essenciais para o cuidado diário.</p>
             </article>
-          </div>
-        </div>
-      </section>
-
-      <section className="py-16">
-        <div className="mx-auto max-w-6xl px-5 sm:px-8">
-          <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
-            <div>
-              <p className="text-sm font-bold uppercase tracking-[0.18em] text-[#a95843]">Nosso motivo</p>
-              <h2 className="mt-2 font-display text-3xl font-semibold sm:text-4xl">Um coelhinho merece cuidado e carinho</h2>
-            </div>
-            <p className="max-w-md text-sm leading-6 text-[#75645a]">As imagens mostram o coelhinho e fazem parte desta campanha de arrecadação.</p>
-          </div>
-          <div className="mt-8 grid gap-4 sm:grid-cols-3">
-            {[photoA, photoB, photoC].map((photo, index) => (
-              <img
-                key={photo}
-                src={photo}
-                alt={`Foto ${index + 1} do coelhinho`}
-                loading="lazy"
-                className="aspect-[4/3] w-full rounded-3xl object-cover shadow-sm"
-              />
-            ))}
           </div>
         </div>
       </section>
