@@ -81,7 +81,7 @@ function DonationPage() {
             fetchPriority="high"
             width={1400}
             height={1050}
-            className="relative aspect-[4/3] w-full rounded-[2rem] object-cover shadow-xl"
+            className="relative mx-auto aspect-[3/4] max-h-[680px] w-full rounded-[2rem] bg-[#f3dfce] object-contain shadow-xl"
           />
           <div className="absolute -bottom-5 -left-3 rounded-2xl bg-white px-5 py-4 shadow-lg sm:-left-7">
             <p className="font-display text-lg font-semibold text-[#92513e]">Pequenos gestos,</p>
